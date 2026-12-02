@@ -21,7 +21,7 @@ jobs:
         with:
           username: manjeetchugh
           token: \${{ secrets.GITHUB_TOKEN }}
-          species: "slime" # bunny, cat, dog, frog, penguin, redpanda, or slime
+          species: "redpanda" # bunny, cat, dog, frog, penguin, redpanda, or slime
           timezone-offset-minutes: "330"
           display-name: "Manjeet"
           pet-name: "Typo"
