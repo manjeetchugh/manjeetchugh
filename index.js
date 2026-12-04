@@ -48,7 +48,8 @@ Meet <strong>Typo</strong> my pixelated mischief-maker, prowling through my READ
 - 🤖 Exploring **AI**, embedded systems, and open source  
 - 🌱 Learning **C** and **Python** by building projects <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="35" alt="Developer animation" />
 ---
-
+> [!WARNING]
+> Working on a very very cool browser extension.Stay Tuned!
 ### 🛠️ Languages & Tools
 
 <p align="center">
